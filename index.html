@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Cuestionario Temático</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="introOverlay" class="intro-overlay">
+    <div class="intro-card">
+      <h1>Bienvenido al Quiz</h1>
+      <p>Si estás listo, pulsa el botón para comenzar. Verás la imagen completa y la música se iniciará automáticamente.</p>
+      <button id="startButton" class="btn">Realizar quiz</button>
+    </div>
+  </div>
+
+  <main class="quiz-container hidden">
+    <header class="header">
+      <h1 id="quizTitle">Mi Cuestionario Temático</h1>
+      <p id="quizSubtitle">Cambia las preguntas, imágenes y el tema directamente en <code>script.js</code>.</p>
+    </header>
+
+    <div id="quiz" class="quiz-card">
+      <div id="questionPanel">
+        <div id="question" class="question">Cargando preguntas...</div>
+        <div id="questionMedia" class="question-media hidden">
+          <img id="questionImage" alt="Imagen relacionada con la pregunta" />
+        </div>
+      </div>
+
+      <div id="options" class="options"></div>
+      <button id="nextButton" class="btn" disabled>Siguiente</button>
+    </div>
+
+    <div id="correctVideoContainer" class="correct-video hidden" aria-hidden="true">
+      <div class="video-crop">
+        <video id="correctVideo" playsinline muted preload="auto">
+          <source src="VIDEO 1.mp4" type="video/mp4" />
+          Tu navegador no soporta video HTML5.
+        </video>
+        <div class="video-overlay-text">RESPUESTA CORRECTA</div>
+      </div>
+      <button id="videoContinueBtn" class="video-continue-btn hidden">CONTINUAR</button>
+    </div>
+
+    <div id="result" class="result hidden"></div>
+  </main>
+
+  <audio id="backgroundAudio" loop preload="auto">
+    <source src="Carlos%20Sadness%20-%20Semitransparente%20(Lyric%20Video)%20%5Bv0gwxrY5PcQ%5D.mp3" type="audio/mpeg" />
+    Tu navegador no soporta audio HTML5.
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
